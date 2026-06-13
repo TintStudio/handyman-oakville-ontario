@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Home Maintenance Services in Oakville | Handyman Oakville Ontario - Discover more about home maintenance services in oakville..">
+  <meta name="keywords" content="{{KEYWORDS}}">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://handyman-oakville-ontario.vercel.app/">
+  <link rel="icon" href="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/logo_7.png" type="image/x-icon">
+  <title>Home Maintenance Services in Oakville | Handyman Oakville Ontario</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    :root {
+      --primary: #141414;
+      --primary-soft: #242424;
+      --accent: #f7b500;
+      --accent-dark: #d99000;
+      --accent-light: #fff3c4;
+      --surface: #fff8e8;
+      --surface-alt: #f7f5ef;
+      --white: #ffffff;
+      --text-dark: #171717;
+      --text-mid: #4b5563;
+      --text-light: #6b7280;
+      --border: #eadfc7;
+      --shadow: 0 18px 50px rgba(20, 20, 20, 0.10);
+      --shadow-soft: 0 8px 26px rgba(20, 20, 20, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--white);
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .display-font {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    a { transition: all 0.2s ease; }
+
+    /* ── NAVBAR ── */
+    .upper-menu {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 48px;
+      min-height: 76px;
+      background: rgba(255,255,255,0.96);
+      border-bottom: 1px solid rgba(234, 223, 199, 0.9);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 8px 28px rgba(20,20,20,0.06);
+      backdrop-filter: blur(12px);
+    }
+
+    .upper-menu::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+    }
+
+    .brand-name a {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(1.05rem, 2vw, 1.45rem);
+      font-weight: 800;
+      color: var(--primary);
+      text-decoration: none;
+      letter-spacing: -0.45px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-name a::before {
+      content: '';
+      width: 12px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(180deg, var(--accent), var(--accent-dark));
+      display: inline-block;
+      box-shadow: 0 6px 18px rgba(247,181,0,0.3);
+    }
+
+    .brand-name a span { color: var(--accent-dark); }
+
+    .menu-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .menu-links a {
+      color: var(--text-mid);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 700;
+      padding: 10px 14px;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+
+    .menu-links a:hover {
+      color: var(--primary);
+      background: var(--accent-light);
+    }
+
+    .menu-links .contact-btn,
+    .menu-links a:last-child {
+      background: var(--accent);
+      color: var(--primary) !important;
+      padding: 11px 22px !important;
+      border-radius: 999px;
+      font-weight: 800;
+      border: 2px solid var(--accent);
+      box-shadow: 0 8px 22px rgba(247,181,0,0.25);
+    }
+
+    .menu-links .contact-btn:hover,
+    .menu-links a:last-child:hover {
+      background: var(--primary) !important;
+      border-color: var(--primary);
+      color: var(--white) !important;
+      transform: translateY(-1px);
+    }
+
+    .dropdown { position: relative; display: inline-block; }
+
+    /* ── DROPDOWN FIX: scrollable + flip-up when off-screen ── */
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: calc(100% + 12px);
+      left: 0;
+      background: var(--white);
+      min-width: 250px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      z-index: 200;
+      overflow: hidden;
+      max-height: calc(100vh - 100px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+      scrollbar-color: var(--accent) transparent;
+    }
+
+    .dropdown-content::-webkit-scrollbar { width: 6px; }
+    .dropdown-content::-webkit-scrollbar-track { background: transparent; }
+    .dropdown-content::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
+    .dropdown-content::-webkit-scrollbar-thumb:hover { background: var(--accent-dark); }
+    .dropdown-content.drop-up { top: auto; bottom: calc(100% + 12px); }
+    .dropdown:hover .dropdown-content { display: block; }
+    .dropdown-content ul { list-style: none; padding: 10px; }
+
+    .dropdown-content a {
+      color: var(--text-mid) !important;
+      padding: 12px 14px !important;
+      display: block;
+      font-size: 0.9rem;
+      border-radius: 10px;
+      transition: all 0.15s ease;
+    }
+
+    .dropdown-content a:hover {
+      background: var(--surface) !important;
+      color: var(--primary) !important;
+      padding-left: 18px !important;
+    }
+
+    /* ── HERO ── */
+    #home {
+      position: relative;
+      min-height: 560px;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(247,181,0,0.28), transparent 28%),
+        linear-gradient(135deg, rgba(20,20,20,0.94), rgba(37,37,37,0.88)),
+        url('mold-inspection.jpg') center/cover no-repeat;
+      overflow: hidden;
+    }
+
+    #home::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(20,20,20,0.92), rgba(20,20,20,0.68)),
+        repeating-linear-gradient(135deg, rgba(255,255,255,0.035) 0 1px, transparent 1px 14px);
+      opacity: 1;
+    }
+
+    #home::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      right: 0;
+      height: 90px;
+      background: var(--white);
+      clip-path: polygon(0 46%, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 86px 32px 116px;
+      text-align: center;
+    }
+
+    .hero-inner::before {
+      content: 'Reliable Results • Fast Help • True Craftsmanship';
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(247,181,0,0.14);
+      color: var(--accent);
+      border: 1px solid rgba(247,181,0,0.35);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      padding: 8px 16px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .hero-inner h1 {
+      font-size: clamp(2.25rem, 5.4vw, 4.7rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.05;
+      letter-spacing: -1.4px;
+      margin-bottom: 24px;
+      text-shadow: 0 8px 30px rgba(0,0,0,0.35);
+    }
+
+
+
+    .hero-cta-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin: 0 0 24px;
+    }
+
+    .hero-phone-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--accent);
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 800;
+      padding: 14px 26px;
+      border-radius: 999px;
+      border: 2px solid var(--accent);
+      box-shadow: 0 12px 30px rgba(247,181,0,0.32);
+    }
+
+    .hero-phone-btn:hover {
+      background: var(--white);
+      border-color: var(--white);
+      color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+
+    .hero-accent-line {
+      width: 110px;
+      height: 6px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+      border-radius: 999px;
+      margin: 0 auto;
+      box-shadow: 0 10px 24px rgba(247,181,0,0.35);
+    }
+
+    /* ── BANNER ── */
+    .banner-container {
+      width: min(1180px, calc(100% - 40px));
+      margin: -20px auto 72px;
+      overflow: hidden;
+      line-height: 0;
+      border-radius: 22px;
+      border: 8px solid var(--white);
+      box-shadow: var(--shadow);
+      position: relative;
+      z-index: 4;
+      background: var(--white);
+    }
+
+    .banner-container::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(20,20,20,0.08), rgba(247,181,0,0.06));
+      pointer-events: none;
+    }
+
+    .banner-image {
+      width: 100%;
+      height: auto;
+      max-height: none;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+
+    /* ── INTRODUCTION ── */
+    #introduction {
+      background: linear-gradient(180deg, var(--white), var(--surface));
+      padding: 86px 0 74px;
+      position: relative;
+    }
+
+    #introduction .max-w-7xl,
+    #content-images .max-w-7xl,
+    footer .max-w-7xl {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    .heading h1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(1.85rem, 3.4vw, 3rem);
+      font-weight: 800;
+      color: var(--primary);
+      background: var(--white);
+      border-left: 7px solid var(--accent);
+      padding: 22px 26px;
+      border-radius: 18px;
+      margin: 0 0 30px;
+      letter-spacing: -0.7px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .intro p {
+      font-size: 1.05rem;
+      color: var(--text-mid);
+      line-height: 1.85;
+      max-width: 900px;
+      margin: 0 auto 22px;
+    }
+
+    .toc {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 30px 34px;
+      margin: 36px 0;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .toc ul {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+      gap: 12px;
+    }
+
+    .toc ul li a {
+      color: var(--text-dark);
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+      border: 1px solid transparent;
+    }
+
+    .toc ul li a::before {
+      content: '✓';
+      width: 22px;
+      height: 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: var(--accent);
+      color: var(--primary);
+      font-size: 0.72rem;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .toc ul li a:hover {
+      color: var(--primary);
+      border-color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    /* ── CONTENT SECTIONS ── */
+    #content-images {
+      background:
+        linear-gradient(180deg, var(--surface), var(--white));
+      padding: 42px 0 86px;
+    }
+
+    .content-row {
+      display: grid;
+      grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+      align-items: stretch;
+      margin-bottom: 54px;
+      gap: 0;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      background: var(--white);
+      border: 1px solid rgba(234,223,199,0.9);
+      position: relative;
+    }
+
+    .content-row::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+      z-index: 3;
+    }
+
+    .content-row.img-left .content-img-wrap  { order: 1; }
+    .content-row.img-left .content-text-wrap { order: 2; }
+    .content-row.img-right .content-text-wrap { order: 1; }
+    .content-row.img-right .content-img-wrap  { order: 2; }
+
+    .content-img-wrap {
+      overflow: hidden;
+      min-height: 430px;
+      height: 100%;
+      position: relative;
+      background: var(--primary-soft);
+    }
+
+    .content-img-wrap::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(20,20,20,0.04), rgba(20,20,20,0.20));
+      pointer-events: none;
+    }
+
+    .content-img-wrap img {
+      width: 100%;
+      height: 100%;
+      min-height: 430px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s ease, filter 0.55s ease;
+      filter: saturate(1.05) contrast(1.04);
+    }
+
+    .content-row:hover .content-img-wrap img { transform: scale(1.045); }
+
+    .content-text-wrap {
+      padding: 54px 56px;
+      background: var(--white);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .content-row.img-right .content-text-wrap {
+      background: linear-gradient(180deg, var(--surface), var(--white));
+    }
+
+    .content-text-wrap h2 {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(1.55rem, 2.8vw, 2.35rem);
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.18;
+      margin-bottom: 18px;
+      letter-spacing: -0.6px;
+      position: relative;
+      padding-bottom: 14px;
+    }
+
+    .content-text-wrap h2::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 72px;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    .content-text-wrap h3 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.18rem;
+      color: var(--primary);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .content-text-wrap p {
+      color: var(--text-mid);
+      font-size: 0.98rem;
+      line-height: 1.85;
+      margin-bottom: 15px;
+    }
+
+    .content-text-wrap ul,
+    .content-text-wrap ol {
+      color: var(--text-mid);
+      font-size: 0.95rem;
+      line-height: 1.8;
+      padding-left: 20px;
+      margin-bottom: 15px;
+    }
+
+    .content-text-wrap ul li,
+    .content-text-wrap ol li { margin-bottom: 7px; }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      background: var(--accent-light);
+      color: var(--primary);
+      border: 1px solid rgba(247,181,0,0.35);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      padding: 7px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .sub-section {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 22px 24px;
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sub-section::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 5px;
+      background: var(--accent);
+      opacity: 0.85;
+    }
+
+    .sub-section:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-soft);
+      border-color: rgba(247,181,0,0.65);
+    }
+
+    .sub-section h3 {
+      font-family: 'Poppins', sans-serif;
+      color: var(--primary);
+      font-size: 1.06rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .sub-section p {
+      color: var(--text-light);
+      font-size: 0.91rem;
+      line-height: 1.65;
+      margin-bottom: 0;
+    }
+
+    /* ── FAQs ── */
+    #faqs {
+      background: var(--surface-alt);
+      padding: 86px 0;
+      position: relative;
+    }
+
+    #faqs::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+    }
+
+    #faqs .max-w-7xl {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    #faqs h2 {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(1.85rem, 3.5vw, 2.75rem);
+      font-weight: 800;
+      color: var(--primary);
+      text-align: center;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+
+    #faqs .faq-subtitle {
+      text-align: center;
+      color: var(--text-light);
+      margin-bottom: 48px;
+      font-size: 1rem;
+    }
+
+    .faq-section { display: flex; flex-direction: column; gap: 14px; }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: box-shadow 0.25s ease, transform 0.25s ease;
+      background: var(--white);
+    }
+
+    .faq-item:hover {
+      box-shadow: var(--shadow-soft);
+      transform: translateY(-1px);
+    }
+
+    .faq-question {
+      cursor: pointer;
+      padding: 20px 24px;
+      background: var(--white);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 800;
+      font-size: 0.98rem;
+      color: var(--primary);
+      transition: background 0.2s ease;
+      border: none;
+    }
+
+    .faq-question:hover { background: var(--surface); }
+
+    .faq-question .faq-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.85rem;
+      color: var(--primary);
+      transition: transform 0.3s ease;
+      font-weight: 900;
+    }
+
+    .faq-open .faq-question { background: var(--accent-light); }
+    .faq-open .faq-icon { transform: rotate(45deg); border-color: var(--primary); }
+
+    .faq-answer {
+      display: none;
+      padding: 20px 24px;
+      background: var(--white);
+      color: var(--text-mid);
+      font-size: 0.93rem;
+      line-height: 1.78;
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-open .faq-answer { display: block; }
+
+    /* ── FOOTER ── */
+    footer {
+      background:
+        radial-gradient(circle at 10% 0%, rgba(247,181,0,0.16), transparent 28%),
+        var(--primary);
+      color: rgba(255,255,255,0.76);
+      padding: 68px 0 34px;
+    }
+
+    footer h3 {
+      font-family: 'Poppins', sans-serif;
+      color: var(--white);
+      font-size: 1.1rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 3px solid var(--accent);
+      display: inline-block;
+    }
+
+    footer p, footer a {
+      font-size: 0.9rem;
+      line-height: 1.85;
+      color: rgba(255,255,255,0.66);
+    }
+
+    footer a { text-decoration: none; transition: color 0.2s ease; }
+    footer a:hover { color: var(--accent); }
+    footer ul { list-style: none; padding: 0; }
+    footer ul li { margin-bottom: 9px; }
+
+    footer ul li a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    footer ul li a::before {
+      content: '›';
+      color: var(--accent);
+      font-size: 1.25rem;
+      line-height: 1;
+    }
+
+    .footer-bottom {
+      margin-top: 50px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      text-align: center;
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.42);
+    }
+
+    /* ── WHEEL LINKS ── */
+    .wheel-links-wrapper {
+      margin-top: 40px;
+      padding: 30px;
+      background: var(--white);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-soft);
+    }
+
+    /* ── FULL SECTION ── */
+    .full-section {
+      width: 100%;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* ── MAP ── */
+    .map-embed iframe {
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      width: 100%;
+      max-width: 1100px;
+      height: 450px;
+      border: none;
+    }
+
+    /* ── SCROLL ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .anim { animation: fadeUp 0.6s ease both; }
+    .anim-d1 { animation-delay: 0.1s; }
+    .anim-d2 { animation-delay: 0.2s; }
+    .anim-d3 { animation-delay: 0.3s; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .content-row { grid-template-columns: 1fr; }
+      .content-row.img-left .content-img-wrap,
+      .content-row.img-left .content-text-wrap,
+      .content-row.img-right .content-img-wrap,
+      .content-row.img-right .content-text-wrap { order: unset; }
+      .content-img-wrap { min-height: 260px; }
+      .content-img-wrap img { min-height: 260px; }
+      .content-text-wrap { padding: 34px 26px; }
+      .banner-container {
+        width: min(100% - 32px, 1180px);
+        margin: -8px auto 54px;
+        border-width: 6px;
+        border-radius: 18px;
+      }
+      .banner-image { height: auto; }
+    }
+
+    @media (max-width: 768px) {
+      .upper-menu {
+        padding: 12px 16px 10px;
+        min-height: auto;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .menu-links {
+        width: 100%;
+        overflow-x: auto;
+        gap: 6px;
+        padding-bottom: 4px;
+      }
+      .menu-links a {
+        padding: 8px 11px;
+        font-size: 0.82rem;
+        white-space: nowrap;
+      }
+      .dropdown-content { left: 0; min-width: 230px; }
+      .hero-inner { padding: 68px 20px 92px; }
+      .hero-inner::before { font-size: 0.68rem; letter-spacing: 0.8px; }
+      #introduction, #faqs { padding: 62px 0; }
+      #content-images { padding: 26px 0 62px; }
+      #introduction .max-w-7xl,
+      #content-images .max-w-7xl,
+      #faqs .max-w-7xl,
+      footer .max-w-7xl { padding: 0 20px; }
+      .toc ul { grid-template-columns: 1fr; }
+      .heading h1 { padding: 18px 20px; }
+      .banner-container {
+        width: calc(100% - 24px);
+        margin: 0 auto 42px;
+        border-width: 5px;
+        border-radius: 16px;
+      }
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+
+ 
+</head>
+
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <div class="upper-menu">
+    <div class="brand-name">
+      <a href="https://handyman-oakville-ontario.vercel.app/">Handyman Oakville Ontario</a>
+    </div>
+    <div class="menu-links">
+      <a href="https://handyman-oakville-ontario.vercel.app/">Home</a>
+      <div class="dropdown">
+        <a href="#services" class="dropbtn">Services ▼</a>
+        <div class="dropdown-content" id="servicesDropdown">
+          <ul>
+            <li><a href="https://handyman-oakville-ontario.vercel.app/" class="text-blue-600 hover:underline">home maintenance services in oakville</a></li>
+<li><a href="https://handyman-oakville-ontario.vercel.app/fridge-repair-oakville.html" class="text-blue-600 hover:underline">fridge repair oakville</a></li>
+<li><a href="https://handyman-oakville-ontario.vercel.app/tv-mounting-service-mississauga.html" class="text-blue-600 hover:underline">tv mounting service mississauga</a></li>
+
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ══ HERO ══ -->
+  <section id="home">
+    <div class="hero-inner">
+      <h1>Home Maintenance Services in Oakville</h1>
+      <div class="hero-cta-wrap">
+        <a href="tel:(437) 231-4954" class="hero-phone-btn"><i class="fa-solid fa-phone"></i> Call Now: (437) 231-4954</a>
+      </div>
+      <div class="hero-accent-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ══ INTRODUCTION ══ -->
+  <section id="introduction" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-gray-800 mb-4">There's a particular kind of stress that builds up when a home isn't being maintained. It rarely arrives all at once — it accumulates. A caulk line that's starting to separate, a kitchen cabinet door that needs a new hinge, a light fixture that flickers when someone walks past it. None of these things are emergencies on their own, but together they create the quiet background noise of a home that isn't quite right. For many homeowners in Oakville, that noise has been growing louder.</p>
+<p class="text-gray-800 mb-4">Home maintenance services in Oakville cover a broad range of tasks — from seasonal upkeep and interior repairs to installations and updates that make everyday life in a home easier and more comfortable. The challenge for most people isn't knowing that these things need to be done. It's finding the time, the tools, and the right skills to do all of them properly, without turning a Saturday into a frustrating half-finished project.</p>
+<p class="text-gray-800 mb-4">That's where a skilled, local handyman becomes genuinely useful. <a href="https://handymanoakvilleontario.ca/" style="color:blue;">Handyman Oakville Ontario</a> handles the kind of practical, hands-on home maintenance work that Oakville homeowners, condo owners, and landlords need done regularly — and done in a way that actually holds up over time.</p>
+
+      <!-- IF_LINK_WHEEL_START -->
+      <a href='https://handyman-oakville-ontario.vercel.app/fridge-repair-oakville.html' class='text-blue-600 hover:underline'>Fridge Repair Oakville | Local Appliance Help You Can Trust</a><br><a href='https://handyman-oakville-ontario.vercel.app/tv-mounting-service-mississauga.html' class='text-blue-600 hover:underline'>TV Mounting Service Mississauga | Wall Mount Installation</a><br>
+      <!-- IF_LINK_WHEEL_END -->
+    </div>
+  </section>
+
+
+  <!-- ══ BANNER ══ -->
+  <section class="banner-container">
+    <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/oakville-home-improvement-services.png" alt="Handyman Oakville Ontario Banner" class="banner-image">
+  </section>
+
+
+  <!-- ══ CONTENT WITH IMAGES ══ -->
+  <section id="content-images" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Row 1 — IMAGE LEFT | CONTENT RIGHT -->
+      <div class="content-row img-left">
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/oakville-home-repair-services_1.png" alt="Oakville Home Repair Services">
+        </div>
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>Why Consistent Home Maintenance Is an Investment, Not an Expense</h3>
+<p class="text-gray-800 mb-4">Most homeowners think about maintenance costs in the wrong direction. The question shouldn't be "how much does this repair cost?" — it should be "how much does skipping this repair cost?" The answer is almost always more than expected, and it almost always involves a bigger job down the line.</p>
+<p class="text-gray-800 mb-4">A sliding closet door that's slightly off its track puts stress on the bottom guide and the upper rollers every time it's used. Left alone for six months, what was a 30-minute roller replacement becomes a track realignment plus a new guide plus possible door frame adjustment. The original fix was simple. The accumulated fix is not.</p>
+<p class="text-gray-800 mb-4">Caulking is another area where the cost of delay is disproportionate. A cracked or missing caulk line around a bathtub or shower is an invitation for water to enter the wall cavity. In Oakville homes that sit on older lots near Lakeshore Road, we regularly see tile work that's come loose and subfloor damage that started as a caulk line no one got around to refreshing. The repair bill for that kind of water damage is significantly higher than a tube of caulk and an hour of work.</p>
+<p class="text-gray-800 mb-4">Electrical fixtures also fall into this category. A light fixture that flickers isn't just annoying — it may indicate a loose wire connection at the junction box, which is a fire risk if left unaddressed. Many homeowners prefer to have that kind of work looked at by an experienced, insured professional rather than investigating it themselves, and that instinct is the right one.</p>
+<p class="text-gray-800 mb-4">For landlords managing rental properties in Oakville, the economics of maintenance are even more clear-cut. A tenant who reports a problem and sees it fixed promptly stays longer and takes better care of the property. A tenant whose requests sit unaddressed for weeks starts looking for another place to live. Vacancy and turnover are far more expensive than any individual repair.</p>
+<p class="text-gray-800 mb-4">The honest bottom line is this: home maintenance is cheaper and easier when it happens on schedule, not in reaction to something failing. Building a habit of regular upkeep — even if that means calling in outside help for the jobs you don't want to tackle yourself — is simply the most practical approach to long-term homeownership.</p>
+        </div>
+      </div>
+
+      <!-- Row 2 — CONTENT LEFT | IMAGE RIGHT -->
+      <div class="content-row img-right">
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>What Home Maintenance Actually Covers From Season to Season</h3>
+<p class="text-gray-800 mb-4">Home maintenance isn't one thing — it's a rotating list of tasks that shifts with the season, the age of the home, and the type of property. Understanding what falls into this category helps homeowners build a realistic picture of what to expect each year.</p>
+<p class="text-gray-800 mb-4">In the spring, the priority in most Oakville homes is assessing what winter did. Caulking around windows and exterior doors contracts in cold weather and often needs refreshing once temperatures stabilize. Interior drywall sometimes shows settling cracks along corners and ceilings that appeared over the winter. Closet systems that have been bearing the weight of winter clothing may need a bracket check or a shelf realignment.</p>
+<p class="text-gray-800 mb-4">Summer tends to surface furniture and fixture issues. Flat-pack furniture assembled the previous year shows whether it was put together correctly — joints that are starting to loosen, shelving that's creeping out of square, bed frames that have developed a wobble. TV mounts get checked when families rearrange rooms. Home offices get set up or reorganized. It's an active time for installation and assembly work.</p>
+<p class="text-gray-800 mb-4">Fall is when Oakville homeowners think about weatherproofing — door sweeps, window caulking, and any exterior light fixtures that need replacing before the short days arrive. Inside, appliances get attention as the home shifts into heavier use. A dryer that's been running hot all summer, a dishwasher that's been slow to drain, a fridge that's louder than it should be — these are the jobs that surface heading into the colder months.</p>
+<p class="text-gray-800 mb-4">Winter creates its own interior repair list. Doors and windows that are slightly out of square become more obvious when drafts push through the gap. Cabinet hardware that worked fine in summer may loosen as the home cycles through heating. Basements used for storage get more traffic, and shelving systems in those spaces get real-world tests.</p>
+<p class="text-gray-800 mb-4">Across all of these, the connecting thread is the same: small tasks need doing, and they add up faster than most homeowners expect. The homes that look great at year five, ten, and twenty are the ones where the upkeep happened consistently, not in panicked bursts.</p>
+        </div>
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/wall-unit-installation-oakville.jpg" alt="Wall Unit Installation Oakville">
+        </div>
+      </div>
+
+      <!-- Row 3 — IMAGE LEFT | CONTENT RIGHT -->
+      <div class="content-row img-left">
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/appliance-repair-in-oakville_2.png" alt="Appliance Repair in Oakville">
+        </div>
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>The Most Common Maintenance Tasks We See Across Oakville Homes</h3>
+<p class="text-gray-800 mb-4">Every home is different, but the list of what needs regular attention tends to follow a predictable pattern. Cabinet hinges are at the top. In kitchens and bathrooms across Oakville, hinges lose their grip on the wood behind them over time — especially soft-close hinges, which are under more mechanical stress than standard types. A loose hinge eventually leads to a sagging door, and a sagging door eventually leads to a misaligned frame.</p>
+<p class="text-gray-800 mb-4">Shelving failure is surprisingly common, particularly in closets and garages. The issue is almost always the original installation — shelf brackets anchored into drywall rather than studs, or anchors that were appropriate for light loads but have been living under real-world weight for years. A shelf that's been holding winter coats, boots, and boxes since the home was built is asking a lot of inadequate hardware.</p>
+<p class="text-gray-800 mb-4">Door repairs — both interior and exterior — come up in nearly every older property we visit. Doors that don't latch properly, handles that have loosened, hinges that have worked their screws out of the frame, closers that have lost their tension. These are the kinds of jobs that each take 20 to 40 minutes but collectively make a home feel either solid or neglected.</p>
+<p class="text-gray-800 mb-4">Appliance performance issues are another consistent category. A washing machine that vibrates across the laundry room floor just needs leveling feet adjusted — usually a 15-minute fix. A dryer that's taking two cycles to dry a standard load may have a clogged vent line, which is also a straightforward job with the right tools. These small fixes extend appliance life and, in the case of the dryer, reduce a real fire risk.</p>
+<p class="text-gray-800 mb-4">Drywall damage accumulates faster than most people notice. Doorknobs punch through walls, wall anchors pull out when furniture gets rearranged, and corner bead takes hits from moving furniture or appliances. In homes along Dundas Street where families have lived for decades, we often find walls that have been touched up by five different people with five different paint mixes. A proper patch — cut clean, backed correctly, taped, mudded in coats, sanded, and primed — disappears. A rushed patch doesn't.</p>
+<p class="text-gray-800 mb-4">Caulking is perhaps the most consistent maintenance item in any home, and also the most overlooked. Kitchen backsplashes, bathroom tile, window frames, and exterior door thresholds all rely on intact caulk lines to keep water where it belongs. Re-caulking once every few years is the kind of preventive task that rarely feels urgent but almost always prevents something that is.</p>
+        </div>
+      </div>
+
+      <!-- Row 4 — CONTENT LEFT | IMAGE RIGHT -->
+      <div class="content-row img-right">
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>Signs Your Home Is Telling You It's Time to Book a Maintenance Visit</h3>
+<p class="text-gray-800 mb-4">Homes communicate. The signals are usually quiet — a door that needs a little more force, a drawer that sticks, a light that hums — but they're reliable indicators that something needs attention. The challenge is knowing which signals to take seriously.</p>
+<p class="text-gray-800 mb-4">Any moisture-related signal deserves immediate attention. Peeling paint near a window, a soft spot in flooring near a bathroom, a ring stain on a ceiling below an upstairs bathroom — these are not cosmetic problems. They're early evidence of water going somewhere it shouldn't, and the longer the source is left unaddressed, the more damage accumulates inside the wall or floor assembly.</p>
+<p class="text-gray-800 mb-4">An electrical fixture that behaves inconsistently — flickering, tripping a breaker, running warm to the touch — should be inspected rather than lived with. This is particularly true in older properties in Glen Abbey and College Park where original wiring has been extended and modified over the years. Loose connections and overloaded circuits are safety concerns, not inconveniences.</p>
+<p class="text-gray-800 mb-4">Sliding doors that drag, skip, or jump off their track are telling you the hardware is worn. The door itself is usually fine — it's the rollers, the bottom guide, or the track that's reached the end of its service life. Running a sliding mirror door or closet track door on worn hardware increases the wear on the frame and door panel, turning a hardware replacement into a more involved repair if it goes too long.</p>
+<p class="text-gray-800 mb-4">A home repair checklist that has more than five items and has been sitting untouched for two months is a clear sign. Most homeowners can generate a mental list of things they've been meaning to fix — the question is whether that list is getting addressed or getting longer. If it's getting longer, a single organized maintenance visit is usually more efficient than letting the list grow indefinitely.</p>
+<p class="text-gray-800 mb-4">If you're approaching a lease renewal, a home sale, or a seasonal change and you're aware that the home isn't in the shape you'd like it to be, that awareness is the signal. The best time to address maintenance items is before they become urgent, not after.</p>
+        </div>
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/handyman-oakville-ontario_3.png" alt="Handyman Oakville Ontario">
+        </div>
+      </div>
+
+      <!-- Row 5 — IMAGE LEFT | CONTENT RIGHT -->
+      <div class="content-row img-left">
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/home-appliance-repair-oakville_4.png" alt="Home Appliance Repair Oakville">
+        </div>
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>Where DIY Makes Sense and Where Professional Help Is the Right Call</h3>
+<p class="text-gray-800 mb-4">The decision to handle a home maintenance task yourself or bring in a handyman is mostly about honest self-assessment. Most homeowners have a reasonable sense of what they're comfortable with — the problem is that the estimate of how hard a job will be often doesn't match reality until it's in progress.</p>
+<p class="text-gray-800 mb-4">Replacing a showerhead, tightening a loose toilet seat, patching a small nail hole with spackle, or assembling a basic piece of flat-pack furniture — these are jobs most people can manage with minimal tools and basic patience. The margin for error is forgiving, and getting them wrong doesn't cause additional damage.</p>
+<p class="text-gray-800 mb-4">Patching drywall beyond a nail hole is a different category. Matching an existing wall texture — whether it's a fine orange peel, a heavier knockdown, or a smooth skim coat — requires specific technique and usually multiple passes. A patch that's done with the wrong compound, not feathered wide enough, or painted without primer will be visible every time the light hits the wall at an angle. In a room where the wall is a focal point, that's a lasting reminder of the repair.</p>
+<p class="text-gray-800 mb-4">Furniture assembly is another job that regularly surprises people. A standard flat-pack bookshelf or simple bed frame is manageable. A large wardrobe, a sectional sofa, or a wall-mounted unit with integrated lighting is a different project. The instructions are rarely as clear as they appear, the tolerances are tight, and one step done out of sequence often requires significant backtracking. In homes with engineered hardwood floors, dragging partially assembled furniture while you troubleshoot puts both the floor and the furniture at risk.</p>
+<p class="text-gray-800 mb-4">TV mounting in a home with tile, brick, or plaster walls is consistently one of the jobs where DIY attempts cause the most secondary damage. Getting an anchor into tile without cracking it requires a diamond-tipped bit, the right speed, and patience — none of which are typical of a first attempt. Plaster walls require a different anchoring approach than standard drywall. A screen that weighs 35 to 50 kilograms needs to be held by hardware that was selected for its weight and VESA pattern, not whatever was on the shelf at the hardware store.</p>
+<p class="text-gray-800 mb-4">Custom closet installation is one of the most satisfying jobs when it's done correctly, and one of the most frustrating when it isn't. A closet system that isn't plumb and level looks obviously wrong from the moment the first item is hung. One that isn't anchored into studs will eventually shift under load. Measuring carefully, laying out the system on paper before drilling a single hole, and verifying that each component is level before moving to the next — this is the kind of systematic work that produces a result that feels solid and looks intentional.</p>
+        </div>
+      </div>
+
+      <!-- Row 6 — CONTENT LEFT | IMAGE RIGHT -->
+      <div class="content-row img-right">
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>How Maintenance Protects Property Value in Oakville's Housing Market</h3>
+<p class="text-gray-800 mb-4">The simplest test: if getting the job wrong means buying replacement materials, repairing secondary damage, or calling in someone to redo it anyway — call in someone to do it right the first time.</p>
+<p class="text-gray-800 mb-4">Oakville's real estate market is one of the more competitive in the Greater Toronto Area, and homes that show well because they've been consistently maintained hold their value differently than homes that haven't. This isn't a matter of luxury upgrades — it's a matter of condition.</p>
+<p class="text-gray-800 mb-4">A buyer walking through a home near Bronte Road or Trafalgar Road is absorbing information about the property's maintenance history in real time. Cabinet doors that sag, caulk lines that have separated, a sliding closet door that jumps its track, a light fixture that buzzes — these details aggregate into an impression that either builds or undermines confidence in the home.</p>
+<p class="text-gray-800 mb-4">For homeowners in Iroquois Ridge North and River Oaks, where homes are larger and the price point is higher, deferred maintenance is a negotiation liability. Buyers in this segment hire inspectors who document everything, and a long list of maintenance items gives a buyer grounds to reduce their offer or walk away. The cost of fixing those items before listing is almost always less than the discount they justify in negotiation.</p>
+<p class="text-gray-800 mb-4">Rental properties have a more immediate relationship with maintenance — it directly affects occupancy. A well-maintained rental in Uptown Core or near the Oakville GO station commands better rates and attracts better tenants than one where issues linger. Property managers who stay ahead of maintenance items don't spend their time fielding complaints; they spend it building long-term tenant relationships.</p>
+<p class="text-gray-800 mb-4">For condo owners, the interior maintenance responsibilities are fully theirs — the common elements are managed by the building corporation, but everything inside the unit is on the owner. A condo in Oakville's more central areas that's been maintained with care — working fixtures, clean caulk lines, properly installed shelving and closet systems, a clean TV mount — shows as a premium unit even if the floor plan is standard.</p>
+        </div>
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/home-maintenance-services-oakville_5.png" alt="Home Maintenance Services Oakville">
+        </div>
+      </div>
+
+      <!-- Row 7 — IMAGE LEFT | CONTENT RIGHT -->
+      <div class="content-row img-left">
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/local-handyman-oakville-ontario_6.png" alt="Local Handyman Oakville Ontario">
+        </div>
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>Serving Homeowners Across Oakville and the Halton Region</h3>
+<p class="text-gray-800 mb-4">Home maintenance and property value aren't separate conversations. A home's condition is a direct expression of how it's been cared for, and buyers, tenants, and appraisers all read that condition accurately. Staying ahead of the maintenance curve is one of the most reliable ways to protect what is, for most people, their most significant financial asset.</p>
+<p class="text-gray-800 mb-4">The range of home types across Oakville — from the century-old homes near Oakville Harbour to the recently built communities around Palermo and Joshua Creek — means that home maintenance work here covers a wide range of situations. Not every home is the same, and the approach to maintaining each one reflects that.</p>
+<p class="text-gray-800 mb-4">In Old Oakville and the streets closest to Lake Ontario, homes are often character properties with original features — plaster walls, older window frames, pre-modern electrical layouts, and construction materials that don't always match what you'd find in a newer build. Working in these homes requires knowing what you're dealing with before you start. A drill bit that works fine in modern drywall can crack old plaster if the speed and pressure aren't adjusted. Anchoring into a plaster wall requires a different approach than standard stud-and-drywall construction.</p>
+<p class="text-gray-800 mb-4">In the newer subdivisions — Clearview, Eastlake, Iroquois Ridge South — the homes are more standardized in their construction, but they come with their own maintenance patterns. Warranty periods expire, and the repairs that were covered for the first year or two become the homeowner's responsibility. Closet systems get added, furniture gets assembled, TV mounts get installed, and appliances start showing the first signs of wear. These are productive maintenance years.</p>
+<p class="text-gray-800 mb-4">Burlington and Mississauga homeowners in communities adjacent to Oakville have access to the same level of skilled home service support. The repair and maintenance needs along Burloak Drive or near Winston Churchill Boulevard don't differ meaningfully from those inside Oakville's borders — and local handyman support that covers the full Halton Region makes practical sense for a mobile, connected community.</p>
+<p class="text-gray-800 mb-4">For properties along Upper Middle Road or off Neyagawa Boulevard where townhome and semi-detached developments are common, strata and condo rules sometimes affect what can be done to shared walls. Understanding which repairs are the owner's responsibility and which fall under the building corporation is an important starting point for any maintenance visit.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Our Resources Section -->
+<section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-10">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900">
+                Our Resources
+            </h2>
+            <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
+                Explore our latest resources, guides, and helpful information.
+            </p>
+        </div>
+
+        <!-- Google Sheet -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-200 mb-8">
+            <iframe
+                src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQMd46a-vg0T86qATHQKNzO3UCg-AAa5xmC8I-jRZ_iMsCwkIxnh_BUOT9STS6TsCvS8vaQL4fJoapA/pubhtml?widget=true&amp;headers=false"
+                class="w-full h-[700px] border-0"
+                loading="lazy"
+                title="Google Sheet Resources">
+            </iframe>
+        </div>
+
+        <!-- Google Drive Folder -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-200">
+            <iframe
+                src="https://drive.google.com/embeddedfolderview?id=1sc3DLtWCn8lnlicUHA11NQAdPr7Ha1O9#grid"
+                class="w-full h-[700px] border-0"
+                loading="lazy"
+                title="Google Drive Resources">
+            </iframe>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+  <!-- ══ FAQs ══ -->
+  <section id="faqs" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="space-y-6">
+        <section class="faq-section space-y-4">
+          
+          <div class="mb-8">
+<h3 class="text-2xl font-semibold mb-4">Frequently Asked Questions</h3>
+
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q Can a custom closet system be installed in a condo where drilling into shared walls is restricted?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A In many cases, yes. Freestanding closet systems and modular units that anchor to the floor and ceiling rather than directly into shared walls are a practical alternative. Where wall anchoring is permitted within a unit's own walls, a properly installed system that hits studs rather than relying purely on drywall anchors is always the right approach. Reviewing your condo's building guidelines before booking is a useful first step, and any experienced handyman working in condo buildings should already be familiar with these considerations.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q How do I know if my fridge problem is worth repairing or if I should just replace the unit?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A A general guideline is to consider replacing the fridge if the repair cost exceeds half the price of a comparable new unit — especially if the appliance is more than 12 years old. For fridges under 8 years old with a single failed component, repair almost always makes more financial sense. A technician can give you a clear assessment after inspecting the unit.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q Can cables be hidden behind the wall in a condo?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A It depends on the condo building and wall type. In drywall partition walls, in-wall cable management kits can be used to route cables cleanly through the wall cavity. In concrete exterior walls, this is not feasible without significant work, so surface-mounted cable raceways are the standard solution. Some condo buildings also have rules about in-wall work, so it is worth confirming with building management before cutting access holes.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q Are landlords in Oakville required to repair a broken fridge in a rental unit?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A Under Ontario's Residential Tenancies Act, landlords are generally required to maintain appliances that were included in the rental unit at the start of the tenancy. A non-functioning fridge should be addressed promptly — typically within a day or two — as it falls under the standard of keeping the unit in a good state of repair. Working with a local repair service that can respond quickly helps landlords meet this obligation without extended delays.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q How do I know if my wall can support a TV mount?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A Most drywall walls with wood framing can support a wall-mounted television as long as the mount is anchored into the studs rather than drywall alone. For concrete walls in Mississauga condos, the wall material is typically strong enough for any residential TV size, but requires the correct concrete anchors and a hammer drill to install them properly. The key is matching the anchoring method to the wall type — not assuming one approach works everywhere.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q How do I know if a drywall patch was done correctly?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A A well-done drywall patch should be invisible once painted. Run your hand across it — it should feel level with the surrounding wall, with no raised edges or depressions. Hold a light source at an angle to the wall — good patches won't show any shadowing along the repair edges. If the patch is visible under normal lighting or under an angled light, it either wasn't feathered wide enough, wasn't sanded to a smooth transition, or needed another coat of compound before finishing.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q What is the difference between a fixed mount, a tilting mount, and a full-motion mount?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A A fixed mount holds the TV flat against the wall with no movement. A tilting mount allows the screen to angle slightly downward, which is useful when the mount position is higher than ideal eye level. A full-motion or articulating mount allows the TV to swing out from the wall, rotate left or right, and tilt — giving maximum flexibility for viewing from different positions. Full-motion mounts require more robust anchoring due to the leverage they create when extended.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q How often should I clean my fridge's condenser coils?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A Every 6 to 12 months in most homes. If you have dogs or cats, every 3 to 4 months is more realistic because pet hair accumulates on the coils quickly. The process takes about 15 minutes: unplug the fridge, pull it away from the wall, and use a coil brush or vacuum attachment to remove the buildup. It's the single most effective maintenance step for extending the life of your appliance.
+  </div>
+</details>
+            </div>
+
+        </section>
+      </div>
+    </div>
+  </section>
+
+  
+
+
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Contact -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Contact Us</h3>
+          <p class="text-gray-400 mb-2">1359 White Oaks Blvd, Oakville ON L6H 2R8</p>
+          <p class="text-gray-400">Phone: <a href="tel:(437) 231-4954">(437) 231-4954</a></p>
+          <p class="text-gray-400"><a href="https://handymanoakvilleontario.ca/" class="text-gray-400 hover:text-white" rel="Nofollow">https://handymanoakvilleontario.ca/</a></p>
+       <p class="text-gray-400"><a href="https://handyman-oakville-ontario.vercel.app/sitemap.html" class="text-gray-400 hover:text-white" rel="Nofollow">Sitemap</a></p>
+
+        </div>
+
+        <!-- Important Links -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Important Links</h3>
+          <ul class="space-y-2">
+            <li><a href="https://handyman-oakville-ontario.netlify.app/" class="text-blue-600 hover:underline">Handyman Oakville Ontario</a></li>
+<li><a href="https://handyman-oakville-ontario.github.io/handyman-oakville-ontario/" class="text-blue-600 hover:underline">handyman Services in Oakville</a></li>
+<li><a href="https://handyman-oakville-ontario-da485a.gitlab.io" class="text-blue-600 hover:underline">Appliance repair Services in Oakville</a></li>
+<li><a href="https://handyman-oakville-ontario.pages.dev/" class="text-blue-600 hover:underline">Appliance repair in Oakville</a></li>
+<li><a href="https://handyman-oakville-ontario.vercel.app/" class="text-blue-600 hover:underline">Handyman Services Mississauga</a></li>
+<li><a href="https://s3.us-east-005.backblazeb2.com/localseorank/handyman-oakville-ontario/index.html" class="text-blue-600 hover:underline">Best handyman services in Mississauga</a></li>
+<li><a href="https://s3.eu-north-1.amazonaws.com/localseorank/handyman-oakville-ontario/index.html" class="text-blue-600 hover:underline">same day handyman Oakville</a></li>
+<li><a href="https://sites.google.com/view/handyman-oakvilleontario/home" class="text-blue-600 hover:underline">Handyman Oakville Ontario</a></li>
+
+          </ul>
+        </div>
+
+   <!-- Social (slot available) -->
+
+      </div>
+
+
+      <div class="footer-bottom mt-8 text-center">Copyright © 2026 Handyman Oakville Ontario. </div>
+    </div>
+  </footer>
+
+<script>
+  function scrollCarSlider(direction) {
+    const slider = document.getElementById('carSlider');
+    slider.scrollBy({
+      left: direction * 320,
+      behavior: 'smooth'
+    });
+  }
+</script>
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const item = this.closest('.faq-item');
+        const isOpen = item.classList.contains('faq-open');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('faq-open'));
+        if (!isOpen) item.classList.add('faq-open');
+      });
+    });
+
+    // ── DROPDOWN: flip upward if it would overflow the bottom of the viewport ──
+    document.querySelectorAll('.dropdown').forEach(function(dropdown) {
+      dropdown.addEventListener('mouseenter', function() {
+        var content = this.querySelector('.dropdown-content');
+        if (!content) return;
+
+        // Reset any previous flip so we can measure correctly
+        content.classList.remove('drop-up');
+        content.style.display = 'block';
+
+        var rect = content.getBoundingClientRect();
+        var viewportHeight = window.innerHeight;
+
+        // If the bottom edge goes off-screen, flip it upward
+        if (rect.bottom > viewportHeight) {
+          content.classList.add('drop-up');
+        }
+
+        // Recalculate max-height based on available space
+        if (content.classList.contains('drop-up')) {
+          // Space above the navbar trigger
+          var triggerRect = this.getBoundingClientRect();
+          content.style.maxHeight = (triggerRect.top - 16) + 'px';
+        } else {
+          // Space below the navbar
+          content.style.maxHeight = (viewportHeight - rect.top - 16) + 'px';
+        }
+      });
+
+      dropdown.addEventListener('mouseleave', function() {
+        var content = this.querySelector('.dropdown-content');
+        if (!content) return;
+        content.style.display = '';
+        content.style.maxHeight = '';
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fridge Repair Oakville | Local Appliance Help You Can Trust - Discover more about fridge repair oakville..">
+  <meta name="keywords" content="{{KEYWORDS}}">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://handyman-oakville-ontario.vercel.app/fridge-repair-oakville.html">
+  <link rel="icon" href="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/logo_7.png" type="image/x-icon">
+  <title>Fridge Repair Oakville | Local Appliance Help You Can Trust</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    :root {
+      --primary: #141414;
+      --primary-soft: #242424;
+      --accent: #f7b500;
+      --accent-dark: #d99000;
+      --accent-light: #fff3c4;
+      --surface: #fff8e8;
+      --surface-alt: #f7f5ef;
+      --white: #ffffff;
+      --text-dark: #171717;
+      --text-mid: #4b5563;
+      --text-light: #6b7280;
+      --border: #eadfc7;
+      --shadow: 0 18px 50px rgba(20, 20, 20, 0.10);
+      --shadow-soft: 0 8px 26px rgba(20, 20, 20, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--white);
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .display-font {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    a { transition: all 0.2s ease; }
+
+    /* ── NAVBAR ── */
+    .upper-menu {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 48px;
+      min-height: 76px;
+      background: rgba(255,255,255,0.96);
+      border-bottom: 1px solid rgba(234, 223, 199, 0.9);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 8px 28px rgba(20,20,20,0.06);
+      backdrop-filter: blur(12px);
+    }
+
+    .upper-menu::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+    }
+
+    .brand-name a {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(1.05rem, 2vw, 1.45rem);
+      font-weight: 800;
+      color: var(--primary);
+      text-decoration: none;
+      letter-spacing: -0.45px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-name a::before {
+      content: '';
+      width: 12px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(180deg, var(--accent), var(--accent-dark));
+      display: inline-block;
+      box-shadow: 0 6px 18px rgba(247,181,0,0.3);
+    }
+
+    .brand-name a span { color: var(--accent-dark); }
+
+    .menu-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .menu-links a {
+      color: var(--text-mid);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 700;
+      padding: 10px 14px;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+
+    .menu-links a:hover {
+      color: var(--primary);
+      background: var(--accent-light);
+    }
+
+    .menu-links .contact-btn,
+    .menu-links a:last-child {
+      background: var(--accent);
+      color: var(--primary) !important;
+      padding: 11px 22px !important;
+      border-radius: 999px;
+      font-weight: 800;
+      border: 2px solid var(--accent);
+      box-shadow: 0 8px 22px rgba(247,181,0,0.25);
+    }
+
+    .menu-links .contact-btn:hover,
+    .menu-links a:last-child:hover {
+      background: var(--primary) !important;
+      border-color: var(--primary);
+      color: var(--white) !important;
+      transform: translateY(-1px);
+    }
+
+    .dropdown { position: relative; display: inline-block; }
+
+    /* ── DROPDOWN FIX: scrollable + flip-up when off-screen ── */
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: calc(100% + 12px);
+      left: 0;
+      background: var(--white);
+      min-width: 250px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      z-index: 200;
+      overflow: hidden;
+      max-height: calc(100vh - 100px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+      scrollbar-color: var(--accent) transparent;
+    }
+
+    .dropdown-content::-webkit-scrollbar { width: 6px; }
+    .dropdown-content::-webkit-scrollbar-track { background: transparent; }
+    .dropdown-content::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
+    .dropdown-content::-webkit-scrollbar-thumb:hover { background: var(--accent-dark); }
+    .dropdown-content.drop-up { top: auto; bottom: calc(100% + 12px); }
+    .dropdown:hover .dropdown-content { display: block; }
+    .dropdown-content ul { list-style: none; padding: 10px; }
+
+    .dropdown-content a {
+      color: var(--text-mid) !important;
+      padding: 12px 14px !important;
+      display: block;
+      font-size: 0.9rem;
+      border-radius: 10px;
+      transition: all 0.15s ease;
+    }
+
+    .dropdown-content a:hover {
+      background: var(--surface) !important;
+      color: var(--primary) !important;
+      padding-left: 18px !important;
+    }
+
+    /* ── HERO ── */
+    #home {
+      position: relative;
+      min-height: 560px;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(247,181,0,0.28), transparent 28%),
+        linear-gradient(135deg, rgba(20,20,20,0.94), rgba(37,37,37,0.88)),
+        url('mold-inspection.jpg') center/cover no-repeat;
+      overflow: hidden;
+    }
+
+    #home::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(20,20,20,0.92), rgba(20,20,20,0.68)),
+        repeating-linear-gradient(135deg, rgba(255,255,255,0.035) 0 1px, transparent 1px 14px);
+      opacity: 1;
+    }
+
+    #home::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      right: 0;
+      height: 90px;
+      background: var(--white);
+      clip-path: polygon(0 46%, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 86px 32px 116px;
+      text-align: center;
+    }
+
+    .hero-inner::before {
+      content: 'Reliable Results • Fast Help • True Craftsmanship';
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(247,181,0,0.14);
+      color: var(--accent);
+      border: 1px solid rgba(247,181,0,0.35);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      padding: 8px 16px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .hero-inner h1 {
+      font-size: clamp(2.25rem, 5.4vw, 4.7rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.05;
+      letter-spacing: -1.4px;
+      margin-bottom: 24px;
+      text-shadow: 0 8px 30px rgba(0,0,0,0.35);
+    }
+
+
+
+    .hero-cta-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin: 0 0 24px;
+    }
+
+    .hero-phone-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--accent);
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 800;
+      padding: 14px 26px;
+      border-radius: 999px;
+      border: 2px solid var(--accent);
+      box-shadow: 0 12px 30px rgba(247,181,0,0.32);
+    }
+
+    .hero-phone-btn:hover {
+      background: var(--white);
+      border-color: var(--white);
+      color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+
+    .hero-accent-line {
+      width: 110px;
+      height: 6px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+      border-radius: 999px;
+      margin: 0 auto;
+      box-shadow: 0 10px 24px rgba(247,181,0,0.35);
+    }
+
+    /* ── BANNER ── */
+    .banner-container {
+      width: min(1180px, calc(100% - 40px));
+      margin: -20px auto 72px;
+      overflow: hidden;
+      line-height: 0;
+      border-radius: 22px;
+      border: 8px solid var(--white);
+      box-shadow: var(--shadow);
+      position: relative;
+      z-index: 4;
+      background: var(--white);
+    }
+
+    .banner-container::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(20,20,20,0.08), rgba(247,181,0,0.06));
+      pointer-events: none;
+    }
+
+    .banner-image {
+      width: 100%;
+      height: auto;
+      max-height: none;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+
+    /* ── INTRODUCTION ── */
+    #introduction {
+      background: linear-gradient(180deg, var(--white), var(--surface));
+      padding: 86px 0 74px;
+      position: relative;
+    }
+
+    #introduction .max-w-7xl,
+    #content-images .max-w-7xl,
+    footer .max-w-7xl {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    .heading h1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(1.85rem, 3.4vw, 3rem);
+      font-weight: 800;
+      color: var(--primary);
+      background: var(--white);
+      border-left: 7px solid var(--accent);
+      padding: 22px 26px;
+      border-radius: 18px;
+      margin: 0 0 30px;
+      letter-spacing: -0.7px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .intro p {
+      font-size: 1.05rem;
+      color: var(--text-mid);
+      line-height: 1.85;
+      max-width: 900px;
+      margin: 0 auto 22px;
+    }
+
+    .toc {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 30px 34px;
+      margin: 36px 0;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .toc ul {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+      gap: 12px;
+    }
+
+    .toc ul li a {
+      color: var(--text-dark);
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+      border: 1px solid transparent;
+    }
+
+    .toc ul li a::before {
+      content: '✓';
+      width: 22px;
+      height: 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: var(--accent);
+      color: var(--primary);
+      font-size: 0.72rem;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .toc ul li a:hover {
+      color: var(--primary);
+      border-color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    /* ── CONTENT SECTIONS ── */
+    #content-images {
+      background:
+        linear-gradient(180deg, var(--surface), var(--white));
+      padding: 42px 0 86px;
+    }
+
+    .content-row {
+      display: grid;
+      grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+      align-items: stretch;
+      margin-bottom: 54px;
+      gap: 0;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      background: var(--white);
+      border: 1px solid rgba(234,223,199,0.9);
+      position: relative;
+    }
+
+    .content-row::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+      z-index: 3;
+    }
+
+    .content-row.img-left .content-img-wrap  { order: 1; }
+    .content-row.img-left .content-text-wrap { order: 2; }
+    .content-row.img-right .content-text-wrap { order: 1; }
+    .content-row.img-right .content-img-wrap  { order: 2; }
+
+    .content-img-wrap {
+      overflow: hidden;
+      min-height: 430px;
+      height: 100%;
+      position: relative;
+      background: var(--primary-soft);
+    }
+
+    .content-img-wrap::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(20,20,20,0.04), rgba(20,20,20,0.20));
+      pointer-events: none;
+    }
+
+    .content-img-wrap img {
+      width: 100%;
+      height: 100%;
+      min-height: 430px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s ease, filter 0.55s ease;
+      filter: saturate(1.05) contrast(1.04);
+    }
+
+    .content-row:hover .content-img-wrap img { transform: scale(1.045); }
+
+    .content-text-wrap {
+      padding: 54px 56px;
+      background: var(--white);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .content-row.img-right .content-text-wrap {
+      background: linear-gradient(180deg, var(--surface), var(--white));
+    }
+
+    .content-text-wrap h2 {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(1.55rem, 2.8vw, 2.35rem);
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.18;
+      margin-bottom: 18px;
+      letter-spacing: -0.6px;
+      position: relative;
+      padding-bottom: 14px;
+    }
+
+    .content-text-wrap h2::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 72px;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    .content-text-wrap h3 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.18rem;
+      color: var(--primary);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .content-text-wrap p {
+      color: var(--text-mid);
+      font-size: 0.98rem;
+      line-height: 1.85;
+      margin-bottom: 15px;
+    }
+
+    .content-text-wrap ul,
+    .content-text-wrap ol {
+      color: var(--text-mid);
+      font-size: 0.95rem;
+      line-height: 1.8;
+      padding-left: 20px;
+      margin-bottom: 15px;
+    }
+
+    .content-text-wrap ul li,
+    .content-text-wrap ol li { margin-bottom: 7px; }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      background: var(--accent-light);
+      color: var(--primary);
+      border: 1px solid rgba(247,181,0,0.35);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      padding: 7px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .sub-section {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 22px 24px;
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sub-section::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 5px;
+      background: var(--accent);
+      opacity: 0.85;
+    }
+
+    .sub-section:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-soft);
+      border-color: rgba(247,181,0,0.65);
+    }
+
+    .sub-section h3 {
+      font-family: 'Poppins', sans-serif;
+      color: var(--primary);
+      font-size: 1.06rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .sub-section p {
+      color: var(--text-light);
+      font-size: 0.91rem;
+      line-height: 1.65;
+      margin-bottom: 0;
+    }
+
+    /* ── FAQs ── */
+    #faqs {
+      background: var(--surface-alt);
+      padding: 86px 0;
+      position: relative;
+    }
+
+    #faqs::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+    }
+
+    #faqs .max-w-7xl {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    #faqs h2 {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(1.85rem, 3.5vw, 2.75rem);
+      font-weight: 800;
+      color: var(--primary);
+      text-align: center;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+
+    #faqs .faq-subtitle {
+      text-align: center;
+      color: var(--text-light);
+      margin-bottom: 48px;
+      font-size: 1rem;
+    }
+
+    .faq-section { display: flex; flex-direction: column; gap: 14px; }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: box-shadow 0.25s ease, transform 0.25s ease;
+      background: var(--white);
+    }
+
+    .faq-item:hover {
+      box-shadow: var(--shadow-soft);
+      transform: translateY(-1px);
+    }
+
+    .faq-question {
+      cursor: pointer;
+      padding: 20px 24px;
+      background: var(--white);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 800;
+      font-size: 0.98rem;
+      color: var(--primary);
+      transition: background 0.2s ease;
+      border: none;
+    }
+
+    .faq-question:hover { background: var(--surface); }
+
+    .faq-question .faq-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.85rem;
+      color: var(--primary);
+      transition: transform 0.3s ease;
+      font-weight: 900;
+    }
+
+    .faq-open .faq-question { background: var(--accent-light); }
+    .faq-open .faq-icon { transform: rotate(45deg); border-color: var(--primary); }
+
+    .faq-answer {
+      display: none;
+      padding: 20px 24px;
+      background: var(--white);
+      color: var(--text-mid);
+      font-size: 0.93rem;
+      line-height: 1.78;
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-open .faq-answer { display: block; }
+
+    /* ── FOOTER ── */
+    footer {
+      background:
+        radial-gradient(circle at 10% 0%, rgba(247,181,0,0.16), transparent 28%),
+        var(--primary);
+      color: rgba(255,255,255,0.76);
+      padding: 68px 0 34px;
+    }
+
+    footer h3 {
+      font-family: 'Poppins', sans-serif;
+      color: var(--white);
+      font-size: 1.1rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 3px solid var(--accent);
+      display: inline-block;
+    }
+
+    footer p, footer a {
+      font-size: 0.9rem;
+      line-height: 1.85;
+      color: rgba(255,255,255,0.66);
+    }
+
+    footer a { text-decoration: none; transition: color 0.2s ease; }
+    footer a:hover { color: var(--accent); }
+    footer ul { list-style: none; padding: 0; }
+    footer ul li { margin-bottom: 9px; }
+
+    footer ul li a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    footer ul li a::before {
+      content: '›';
+      color: var(--accent);
+      font-size: 1.25rem;
+      line-height: 1;
+    }
+
+    .footer-bottom {
+      margin-top: 50px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      text-align: center;
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.42);
+    }
+
+    /* ── WHEEL LINKS ── */
+    .wheel-links-wrapper {
+      margin-top: 40px;
+      padding: 30px;
+      background: var(--white);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-soft);
+    }
+
+    /* ── FULL SECTION ── */
+    .full-section {
+      width: 100%;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* ── MAP ── */
+    .map-embed iframe {
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      width: 100%;
+      max-width: 1100px;
+      height: 450px;
+      border: none;
+    }
+
+    /* ── SCROLL ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .anim { animation: fadeUp 0.6s ease both; }
+    .anim-d1 { animation-delay: 0.1s; }
+    .anim-d2 { animation-delay: 0.2s; }
+    .anim-d3 { animation-delay: 0.3s; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .content-row { grid-template-columns: 1fr; }
+      .content-row.img-left .content-img-wrap,
+      .content-row.img-left .content-text-wrap,
+      .content-row.img-right .content-img-wrap,
+      .content-row.img-right .content-text-wrap { order: unset; }
+      .content-img-wrap { min-height: 260px; }
+      .content-img-wrap img { min-height: 260px; }
+      .content-text-wrap { padding: 34px 26px; }
+      .banner-container {
+        width: min(100% - 32px, 1180px);
+        margin: -8px auto 54px;
+        border-width: 6px;
+        border-radius: 18px;
+      }
+      .banner-image { height: auto; }
+    }
+
+    @media (max-width: 768px) {
+      .upper-menu {
+        padding: 12px 16px 10px;
+        min-height: auto;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .menu-links {
+        width: 100%;
+        overflow-x: auto;
+        gap: 6px;
+        padding-bottom: 4px;
+      }
+      .menu-links a {
+        padding: 8px 11px;
+        font-size: 0.82rem;
+        white-space: nowrap;
+      }
+      .dropdown-content { left: 0; min-width: 230px; }
+      .hero-inner { padding: 68px 20px 92px; }
+      .hero-inner::before { font-size: 0.68rem; letter-spacing: 0.8px; }
+      #introduction, #faqs { padding: 62px 0; }
+      #content-images { padding: 26px 0 62px; }
+      #introduction .max-w-7xl,
+      #content-images .max-w-7xl,
+      #faqs .max-w-7xl,
+      footer .max-w-7xl { padding: 0 20px; }
+      .toc ul { grid-template-columns: 1fr; }
+      .heading h1 { padding: 18px 20px; }
+      .banner-container {
+        width: calc(100% - 24px);
+        margin: 0 auto 42px;
+        border-width: 5px;
+        border-radius: 16px;
+      }
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+
+ 
+</head>
+
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <div class="upper-menu">
+    <div class="brand-name">
+      <a href="https://handyman-oakville-ontario.vercel.app/">Handyman Oakville Ontario</a>
+    </div>
+    <div class="menu-links">
+      <a href="https://handyman-oakville-ontario.vercel.app/">Home</a>
+      <div class="dropdown">
+        <a href="#services" class="dropbtn">Services ▼</a>
+        <div class="dropdown-content" id="servicesDropdown">
+          <ul>
+            <li><a href="https://handyman-oakville-ontario.vercel.app/" class="text-blue-600 hover:underline">home maintenance services in oakville</a></li>
+<li><a href="https://handyman-oakville-ontario.vercel.app/fridge-repair-oakville.html" class="text-blue-600 hover:underline">fridge repair oakville</a></li>
+<li><a href="https://handyman-oakville-ontario.vercel.app/tv-mounting-service-mississauga.html" class="text-blue-600 hover:underline">tv mounting service mississauga</a></li>
+
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ══ HERO ══ -->
+  <section id="home">
+    <div class="hero-inner">
+      <h1>Fridge Repair Oakville</h1>
+      <div class="hero-cta-wrap">
+        <a href="tel:(437) 231-4954" class="hero-phone-btn"><i class="fa-solid fa-phone"></i> Call Now: (437) 231-4954</a>
+      </div>
+      <div class="hero-accent-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ══ INTRODUCTION ══ -->
+  <section id="introduction" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-gray-800 mb-4">Sheridan College's presence in Oakville creates a steady flow of student rentals and smaller units that need regular attention. These properties tend to accumulate small maintenance items quickly — door hardware, shelving, appliance issues, and the kind of minor drywall repairs that come with high-turnover living. A bundled maintenance visit that addresses several items at once is the most efficient approach for these properties.</p>
+<p class="text-gray-800 mb-4">Whether you're managing a detached home in Glen Abbey, a condo in Kerr Village, or a rental townhome near Bronte Harbour, the logic of consistent home maintenance is the same: stay ahead of the list, address small issues before they become large ones, and work with someone who knows what they're doing and can handle the full range of what a home requires.</p>
+<p class="text-gray-800 mb-4">A fridge that stops working properly is one of those household problems that demands immediate attention. Whether it's running warm, leaking water onto your kitchen floor, or making a sound it wasn't making last week — fridge repair in Oakville is something most homeowners will face at least once, and how quickly you respond often determines whether it's a minor fix or a costly replacement.</p>
+
+      <!-- IF_LINK_WHEEL_START -->
+      <a href='https://handyman-oakville-ontario.vercel.app/' class='text-blue-600 hover:underline'>Home Maintenance Services in Oakville | Handyman Oakville Ontario</a><br><a href='https://handyman-oakville-ontario.vercel.app/tv-mounting-service-mississauga.html' class='text-blue-600 hover:underline'>TV Mounting Service Mississauga | Wall Mount Installation</a><br>
+      <!-- IF_LINK_WHEEL_END -->
+    </div>
+  </section>
+
+
+  <!-- ══ BANNER ══ -->
+  <section class="banner-container">
+    <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/oakville-home-improvement-services.png" alt="Handyman Oakville Ontario Banner" class="banner-image">
+  </section>
+
+
+  <!-- ══ CONTENT WITH IMAGES ══ -->
+  <section id="content-images" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Row 1 — IMAGE LEFT | CONTENT RIGHT -->
+      <div class="content-row img-left">
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/oakville-home-repair-services_1.png" alt="Oakville Home Repair Services">
+        </div>
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>Why Fridge Problems Deserve Prompt Attention</h3>
+<p class="text-gray-800 mb-4">The good news is that many common fridge problems have straightforward solutions. A worn door gasket, a dirty condenser coil, or a faulty start relay are all issues that a skilled technician can often resolve in a single visit. What matters is getting an accurate diagnosis rather than guessing — and for that, most Oakville homeowners find that calling in experienced local repair help is worth every minute.</p>
+<p class="text-gray-800 mb-4"><a href="https://handymanoakvilleontario.ca/" style="color:blue;">Handyman Oakville Ontario</a> provides home appliance repair services across Oakville and surrounding communities in the Halton Region. From detached homes in Glen Abbey to condo units along Lakeshore Road, the types of fridge problems that come up are consistent, and the approach to fixing them is practical and straightforward.</p>
+<p class="text-gray-800 mb-4">Your refrigerator is the only home appliance that never takes a day off. It runs continuously, around the clock, through every season. That constant operation means parts wear gradually — and because the deterioration is slow, many homeowners don't notice the signs until the problem has grown into something more serious.</p>
+<p class="text-gray-800 mb-4">A fridge that's cooling slightly less efficiently than it used to will still feel cold inside. But running even a few degrees above the recommended 4°C means your food isn't being stored safely. Over the course of a week, that difference can silently spoil dairy, deli meats, and leftovers — costing far more than a repair visit.</p>
+<p class="text-gray-800 mb-4">Energy use is the other side of this equation. A fridge in poor repair works harder to maintain temperature, which drives up your hydro bill. In Ontario, where electricity costs are meaningful, an inefficient appliance running 24 hours a day adds up noticeably over a year.</p>
+<p class="text-gray-800 mb-4">Water damage is a risk that doesn't get enough attention. A leaking fridge — whether from a clogged defrost drain or a cracked water supply line — can seep under laminate or hardwood flooring within days. In kitchens without tile, the damage spreads quickly and quietly.</p>
+        </div>
+      </div>
+
+      <!-- Row 2 — CONTENT LEFT | IMAGE RIGHT -->
+      <div class="content-row img-right">
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>The Most Common Fridge Problems in Oakville Homes</h3>
+<p class="text-gray-800 mb-4">For landlords managing rental units near Trafalgar Road or in the River Oaks area, a broken fridge isn't optional to address. Ontario's residential tenancy laws make appliance maintenance an obligation, and tenants expect a prompt response — typically within 24 to 48 hours for something as essential as refrigeration.</p>
+<p class="text-gray-800 mb-4">The practical takeaway is simple: a fridge problem addressed early is almost always cheaper and easier to resolve than one that's been running poorly for weeks. Getting a professional assessment quickly is the smartest move, whether you're a homeowner or a property manager.</p>
+<p class="text-gray-800 mb-4">In residential service calls across Oakville, a handful of fridge problems come up repeatedly. Understanding what's most common helps homeowners recognize symptoms earlier and describe the issue accurately when they call for help.</p>
+<p class="text-gray-800 mb-4">The single most frequent issue is a fridge that's running but not cooling properly. In most cases, this traces back to one of three causes: dirty condenser coils, a failed evaporator fan motor, or a faulty thermistor. None of these are glamorous repairs, but each requires proper diagnosis to identify.</p>
+<p class="text-gray-800 mb-4">Ice buildup on the back wall of the freezer compartment — the kind that doesn't clear on its own — points to a defrost system failure. The defrost heater is supposed to run automatically to melt frost accumulation on the evaporator coils. When it stops working, ice builds up gradually until it blocks airflow and the unit struggles to cool evenly.</p>
+<p class="text-gray-800 mb-4">Door gasket failures are extremely common in fridges that are more than 8 to 10 years old. The rubber seal around the fridge and freezer doors dries out, cracks, or pulls away from the door liner over time. When the seal is compromised, warm air enters constantly, forcing the compressor to compensate by running more often.</p>
+        </div>
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/wall-unit-installation-oakville.jpg" alt="Wall Unit Installation Oakville">
+        </div>
+      </div>
+
+      <!-- Row 3 — IMAGE LEFT | CONTENT RIGHT -->
+      <div class="content-row img-left">
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/appliance-repair-in-oakville_2.png" alt="Appliance Repair in Oakville">
+        </div>
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>Reading the Warning Signs Before the Fridge Gives Out</h3>
+<p class="text-gray-800 mb-4">Water pooling inside the fridge — typically collecting in the crisper drawers or underneath the bottom shelf — is almost always caused by a blocked defrost drain. A small piece of food debris or a buildup of mineral deposits can clog the drain tube, causing meltwater to overflow into the fridge compartment instead of draining away.</p>
+<p class="text-gray-800 mb-4">Ice maker problems are another consistent issue, particularly in Oakville homes where the fridge was upgraded to a model with an ice and water dispenser. The water filter, the supply line connection, or the ice maker assembly itself can all develop faults that stop ice production or cause leaks around the freezer door area.</p>
+<p class="text-gray-800 mb-4">Most fridge failures don't happen without warning. The appliance usually shows signs of trouble for days or weeks before a complete failure — and recognizing those signs early is how homeowners avoid losing a full fridge of groceries.</p>
+<p class="text-gray-800 mb-4">A motor that cycles on and off more frequently than usual is one of the clearest early indicators. You should be able to hear the compressor run for a stretch and then stop. If it seems to run almost constantly, or clicks on and off repeatedly over a short period, the unit is struggling to maintain temperature.</p>
+<p class="text-gray-800 mb-4">Unusual sounds are always worth paying attention to. A grinding or rattling noise from the back of the unit often points to the condenser fan motor, which can develop worn bearings over time. A clicking sound at startup — especially if it's followed by the fridge failing to cool — frequently indicates a faulty start relay on the compressor.</p>
+<p class="text-gray-800 mb-4">Condensation or frost where it shouldn't be is another signal. If you're finding moisture on the outside of the fridge cabinet, or frost accumulating in areas of the freezer that don't normally ice up, the system isn't managing temperature and humidity correctly.</p>
+        </div>
+      </div>
+
+      <!-- Row 4 — CONTENT LEFT | IMAGE RIGHT -->
+      <div class="content-row img-right">
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>What You Can Handle Yourself vs. When to Call a Technician</h3>
+<p class="text-gray-800 mb-4">In older homes near Old Oakville and Bronte Harbour, we occasionally see fridges that develop warmth along the sides of the cabinet — a sign that the heat dissipation system isn't working properly. The sides of a refrigerator should feel slightly warm, but if they're notably hot to the touch, that's worth investigating.</p>
+<p class="text-gray-800 mb-4">A noticeable increase in your hydro bill without a clear explanation is one of the less obvious warning signs. If your electricity usage has crept up and nothing else in your home has changed, your fridge may be consuming significantly more power than it should — often because it's working hard to compensate for a failing component.</p>
+<p class="text-gray-800 mb-4">Any time you notice two or more of these signs at once, don't wait. Two small issues happening simultaneously often indicate that the unit is approaching a more significant failure, and getting a technician in to assess it sooner gives you more options.</p>
+<p class="text-gray-800 mb-4">There are a few fridge maintenance tasks that most homeowners can manage comfortably without any technical background. Knowing the difference between those and the repairs that genuinely need professional attention saves time, money, and unnecessary risk.</p>
+<p class="text-gray-800 mb-4">Cleaning the condenser coils is the single most impactful maintenance task a homeowner can do. Unplug the fridge, pull it away from the wall, and use a coil cleaning brush — available at any hardware store — to remove dust and pet hair from the coils. In homes with pets, this should be done every three to four months. For most households, every six months is sufficient.</p>
+<p class="text-gray-800 mb-4">Replacing a water filter is another task the manufacturer expects owners to handle themselves. Most modern fridges with water dispensers have a filter access point inside the fridge compartment, and the filter typically twists out and back in without tools. The filter should be replaced every six months or when the indicator light comes on.</p>
+        </div>
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/handyman-oakville-ontario_3.png" alt="Handyman Oakville Ontario">
+        </div>
+      </div>
+
+      <!-- Row 5 — IMAGE LEFT | CONTENT RIGHT -->
+      <div class="content-row img-left">
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/home-appliance-repair-oakville_4.png" alt="Home Appliance Repair Oakville">
+        </div>
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>How Fridge Repair Affects Energy Use and Long-Term Costs</h3>
+<p class="text-gray-800 mb-4">Checking and replacing a door gasket is within reach for a handy homeowner. You can test the seal by closing the fridge door on a piece of paper — if it pulls out without resistance, the seal isn't making proper contact. Replacement gaskets are available for most fridge brands online, and installation involves pressing the new gasket into the door channel.</p>
+<p class="text-gray-800 mb-4">However, anything involving the sealed refrigerant system, the compressor wiring, the control board, or internal electrical components should be handled by a professional. These systems require specialized tools and knowledge, and working on them incorrectly can damage the unit irreparably or create safety hazards.</p>
+<p class="text-gray-800 mb-4">This is especially relevant in older Oakville homes where kitchen wiring may not have been updated alongside appliance upgrades. When there's any uncertainty about the electrical supply to the fridge, having a professional assess the situation is the sensible approach — not just for the appliance, but for home safety more broadly.</p>
+<p class="text-gray-800 mb-4">The honest rule of thumb: if it involves opening the back panel of the fridge or working with the refrigerant system, call a technician. If it involves cleaning, replacing a filter, or swapping a door gasket, most homeowners can tackle it with a bit of patience.</p>
+<p class="text-gray-800 mb-4">A refrigerator in good repair and a refrigerator in poor repair can consume meaningfully different amounts of electricity — even if both are keeping food reasonably cold. For Ontario homeowners, where hydro rates include time-of-use pricing, an inefficient appliance running around the clock has a real cost.</p>
+<p class="text-gray-800 mb-4">Dirty condenser coils are the most straightforward example. When heat can't dissipate efficiently from the coils, the compressor has to work longer and harder to complete each refrigeration cycle. Studies on residential appliance efficiency consistently show that dirty coils can increase a fridge's energy consumption by 15 to 25 percent.</p>
+        </div>
+      </div>
+
+      <!-- Row 6 — CONTENT LEFT | IMAGE RIGHT -->
+      <div class="content-row img-right">
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>Fridge Repair in Rental Properties, Condos, and Townhomes</h3>
+<p class="text-gray-800 mb-4">A compromised door seal has a similar effect. Every time warm room air enters the fridge compartment through a faulty gasket, the compressor has to run a cycle to bring the temperature back down. In a busy kitchen — particularly in family homes in College Park or Clearview — the fridge door opens and closes frequently, which compounds the effect of a poor seal.</p>
+<p class="text-gray-800 mb-4">An aging compressor that's losing efficiency draws more electricity over time, even if the fridge is still technically cooling. This gradual increase in power consumption is easy to miss on a monthly bill, but it adds up meaningfully over a year or two.</p>
+<p class="text-gray-800 mb-4">For homeowners planning to stay in their Oakville property for several more years, keeping the fridge in good repair is a straightforward way to manage household operating costs. A repair that costs a modest amount upfront can prevent the elevated electricity costs of running a struggling appliance for another two or three years before it finally fails.</p>
+<p class="text-gray-800 mb-4">For landlords and property managers, energy efficiency in rental units has become increasingly relevant as tenants pay more attention to operating costs. A fridge that runs efficiently is a small but genuine part of making a rental property attractive and well-maintained.</p>
+<p class="text-gray-800 mb-4">Newer refrigerators are substantially more efficient than models from 10 or more years ago, so a repair assessment should always include an honest comparison of repair cost versus the long-term value of a more efficient replacement — a conversation a good technician will have directly.</p>
+<p class="text-gray-800 mb-4">Managing appliance repairs in a rental property in Oakville comes with specific obligations and practical considerations that don't apply the same way to owner-occupied homes. Knowing the landscape helps landlords and property managers handle these situations efficiently.</p>
+        </div>
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/home-maintenance-services-oakville_5.png" alt="Home Maintenance Services Oakville">
+        </div>
+      </div>
+
+      <!-- Row 7 — IMAGE LEFT | CONTENT RIGHT -->
+      <div class="content-row img-left">
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/handyman-oakville-ontario/local-handyman-oakville-ontario_6.png" alt="Local Handyman Oakville Ontario">
+        </div>
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>Fridge Repair Across Oakville Neighbourhoods — What to Expect Locally</h3>
+<p class="text-gray-800 mb-4">Under Ontario's Residential Tenancies Act, appliances that were included in the rental unit at the start of the tenancy are considered part of the rental agreement. A malfunctioning fridge needs to be addressed promptly — not just as a matter of good tenant relations, but as a legal maintenance obligation.</p>
+<p class="text-gray-800 mb-4">In condo buildings along Dundas Street or near the Uptown Core, built-in or counter-depth refrigerators are common. These units sit flush with kitchen cabinetry and often require specific replacement parts that differ from standard freestanding models. A technician familiar with residential appliances across a range of configurations handles these more smoothly than one who primarily services standard units.</p>
+<p class="text-gray-800 mb-4">Townhome kitchens — particularly in newer developments near Neyagawa Boulevard and Joshua Creek — are often designed with tighter spaces around appliances. Pulling a fridge away from the wall for rear access requires care to avoid damaging adjacent cabinetry or flooring, and a professional approach makes a practical difference.</p>
+<p class="text-gray-800 mb-4">Basement apartments and garden suites increasingly common across Oakville and the Halton Region often have compact or bar-style fridges. These smaller units are generally less cost-effective to repair than full-size models, but a quick professional assessment clarifies whether a parts replacement makes sense before you spend money on a new unit.</p>
+<p class="text-gray-800 mb-4">Property managers overseeing multiple units benefit from scheduling preventive appliance checks — ideally at move-out — rather than waiting for tenant complaints to trigger reactive repairs. Catching a failing door seal or a partially blocked condenser coil before a new tenant moves in is far easier than arranging emergency service in the first week of a new tenancy.</p>
+<p class="text-gray-800 mb-4">Oakville isn't a uniform housing market, and the type of fridge repair calls that come in reflect the diversity of homes across different parts of the city. Understanding what's common in different areas gives homeowners a better sense of what to expect.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Our Resources Section -->
+<section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-10">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900">
+                Our Resources
+            </h2>
+            <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
+                Explore our latest resources, guides, and helpful information.
+            </p>
+        </div>
+
+        <!-- Google Sheet -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-200 mb-8">
+            <iframe
+                src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQMd46a-vg0T86qATHQKNzO3UCg-AAa5xmC8I-jRZ_iMsCwkIxnh_BUOT9STS6TsCvS8vaQL4fJoapA/pubhtml?widget=true&amp;headers=false"
+                class="w-full h-[700px] border-0"
+                loading="lazy"
+                title="Google Sheet Resources">
+            </iframe>
+        </div>
+
+        <!-- Google Drive Folder -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-200">
+            <iframe
+                src="https://drive.google.com/embeddedfolderview?id=1sc3DLtWCn8lnlicUHA11NQAdPr7Ha1O9#grid"
+                class="w-full h-[700px] border-0"
+                loading="lazy"
+                title="Google Drive Resources">
+            </iframe>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+  <!-- ══ FAQs ══ -->
+  <section id="faqs" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="space-y-6">
+        <section class="faq-section space-y-4">
+          
+          <div class="mb-8">
+<h3 class="text-2xl font-semibold mb-4">Frequently Asked Questions</h3>
+
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q What is the difference between a fixed mount, a tilting mount, and a full-motion mount?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A A fixed mount holds the TV flat against the wall with no movement. A tilting mount allows the screen to angle slightly downward, which is useful when the mount position is higher than ideal eye level. A full-motion or articulating mount allows the TV to swing out from the wall, rotate left or right, and tilt — giving maximum flexibility for viewing from different positions. Full-motion mounts require more robust anchoring due to the leverage they create when extended.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q What is VESA, and why does it matter when buying a TV bracket?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A VESA is the standardized mounting hole pattern on the back of televisions, measured in millimeters between the holes. Common patterns include 200x200, 400x400, and 600x400, among others. A mounting bracket must match the VESA pattern of your specific TV model — purchasing a bracket without confirming this first is one of the most common and easily avoidable mistakes in TV mounting.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q How do I know if a drywall patch was done correctly?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A A well-done drywall patch should be invisible once painted. Run your hand across it — it should feel level with the surrounding wall, with no raised edges or depressions. Hold a light source at an angle to the wall — good patches won't show any shadowing along the repair edges. If the patch is visible under normal lighting or under an angled light, it either wasn't feathered wide enough, wasn't sanded to a smooth transition, or needed another coat of compound before finishing.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q My fridge's ice maker stopped working. Is that a major repair?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A It depends on the cause. A clogged water filter is the most common and easiest fix — simply replace the filter, which should be done every six months regardless. If the water supply line is frozen or kinked, that's also a manageable repair. A failed ice maker assembly is a more involved replacement, but it's a standard part available for most common fridge brands and typically doesn't require more than a single service visit.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q Are landlords in Oakville required to repair a broken fridge in a rental unit?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A Under Ontario's Residential Tenancies Act, landlords are generally required to maintain appliances that were included in the rental unit at the start of the tenancy. A non-functioning fridge should be addressed promptly — typically within a day or two — as it falls under the standard of keeping the unit in a good state of repair. Working with a local repair service that can respond quickly helps landlords meet this obligation without extended delays.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q How often should caulking be refreshed in an Oakville home?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A Around bathtubs, showers, and kitchen sinks, caulk typically needs refreshing every two to three years under normal use. In bathrooms with higher humidity or older tile work, it may need attention sooner — look for any separation from the surface, discolouration, or visible cracking. Removing the old caulk completely before applying new material is essential; caulking over old caulk doesn't bond properly and peels quickly.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q How do I know if my wall can support a TV mount?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A Most drywall walls with wood framing can support a wall-mounted television as long as the mount is anchored into the studs rather than drywall alone. For concrete walls in Mississauga condos, the wall material is typically strong enough for any residential TV size, but requires the correct concrete anchors and a hammer drill to install them properly. The key is matching the anchoring method to the wall type — not assuming one approach works everywhere.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q Can a TV mounting visit be combined with other home repairs?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A Yes, and for most homeowners it makes sense to combine multiple tasks into a single visit rather than booking separately. TV mounting alongside furniture assembly, shelving installation, or cable management for other devices in the same room is a common combination. Providing a complete list of tasks when booking allows the visit to be scoped and scheduled for the right amount of time.
+  </div>
+</details>
+            </div>
+
+        </section>
+      </div>
+    </div>
+  </section>
+
+  
+
+
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Contact -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Contact Us</h3>
+          <p class="text-gray-400 mb-2">1359 White Oaks Blvd, Oakville ON L6H 2R8</p>
+          <p class="text-gray-400">Phone: <a href="tel:(437) 231-4954">(437) 231-4954</a></p>
+          <p class="text-gray-400"><a href="https://handymanoakvilleontario.ca/" class="text-gray-400 hover:text-white" rel="Nofollow">https://handymanoakvilleontario.ca/</a></p>
+       <p class="text-gray-400"><a href="https://handyman-oakville-ontario.vercel.app/sitemap.html" class="text-gray-400 hover:text-white" rel="Nofollow">Sitemap</a></p>
+
+        </div>
+
+        <!-- Important Links -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Important Links</h3>
+          <ul class="space-y-2">
+            <li><a href="https://handyman-oakville-ontario.netlify.app/" class="text-blue-600 hover:underline">Handyman Oakville Ontario</a></li>
+<li><a href="https://handyman-oakville-ontario.github.io/handyman-oakville-ontario/" class="text-blue-600 hover:underline">handyman Services in Oakville</a></li>
+<li><a href="https://handyman-oakville-ontario-da485a.gitlab.io" class="text-blue-600 hover:underline">Appliance repair Services in Oakville</a></li>
+<li><a href="https://handyman-oakville-ontario.pages.dev/" class="text-blue-600 hover:underline">Appliance repair in Oakville</a></li>
+<li><a href="https://handyman-oakville-ontario.vercel.app/" class="text-blue-600 hover:underline">Handyman Services Mississauga</a></li>
+<li><a href="https://s3.us-east-005.backblazeb2.com/localseorank/handyman-oakville-ontario/index.html" class="text-blue-600 hover:underline">Best handyman services in Mississauga</a></li>
+<li><a href="https://s3.eu-north-1.amazonaws.com/localseorank/handyman-oakville-ontario/index.html" class="text-blue-600 hover:underline">same day handyman Oakville</a></li>
+<li><a href="https://sites.google.com/view/handyman-oakvilleontario/home" class="text-blue-600 hover:underline">Handyman Oakville Ontario</a></li>
+
+          </ul>
+        </div>
+
+   <!-- Social (slot available) -->
+
+      </div>
+
+
+      <div class="footer-bottom mt-8 text-center">Copyright © 2026 Handyman Oakville Ontario. </div>
+    </div>
+  </footer>
+
+<script>
+  function scrollCarSlider(direction) {
+    const slider = document.getElementById('carSlider');
+    slider.scrollBy({
+      left: direction * 320,
+      behavior: 'smooth'
+    });
+  }
+</script>
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const item = this.closest('.faq-item');
+        const isOpen = item.classList.contains('faq-open');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('faq-open'));
+        if (!isOpen) item.classList.add('faq-open');
+      });
+    });
+
+    // ── DROPDOWN: flip upward if it would overflow the bottom of the viewport ──
+    document.querySelectorAll('.dropdown').forEach(function(dropdown) {
+      dropdown.addEventListener('mouseenter', function() {
+        var content = this.querySelector('.dropdown-content');
+        if (!content) return;
+
+        // Reset any previous flip so we can measure correctly
+        content.classList.remove('drop-up');
+        content.style.display = 'block';
+
+        var rect = content.getBoundingClientRect();
+        var viewportHeight = window.innerHeight;
+
+        // If the bottom edge goes off-screen, flip it upward
+        if (rect.bottom > viewportHeight) {
+          content.classList.add('drop-up');
+        }
+
+        // Recalculate max-height based on available space
+        if (content.classList.contains('drop-up')) {
+          // Space above the navbar trigger
+          var triggerRect = this.getBoundingClientRect();
+          content.style.maxHeight = (triggerRect.top - 16) + 'px';
+        } else {
+          // Space below the navbar
+          content.style.maxHeight = (viewportHeight - rect.top - 16) + 'px';
+        }
+      });
+
+      dropdown.addEventListener('mouseleave', function() {
+        var content = this.querySelector('.dropdown-content');
+        if (!content) return;
+        content.style.display = '';
+        content.style.maxHeight = '';
+      });
+    });
+  </script>
+</body>
+</html>
